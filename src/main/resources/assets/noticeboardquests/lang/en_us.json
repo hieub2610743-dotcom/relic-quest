@@ -1,0 +1,9 @@
+{
+  "block.noticeboardquests.notice_board": "Medieval Notice Board",
+  "block.noticeboardquests.notice_board_part": "Medieval Notice Board",
+  "item.noticeboardquests.notice_board": "Medieval Notice Board",
+  "category.noticeboardquests.slay": "Slay",
+  "category.noticeboardquests.gather": "Gather",
+  "category.noticeboardquests.riddle": "Riddle",
+  "category.noticeboardquests.relic": "Relic"
+}

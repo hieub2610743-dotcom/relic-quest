@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "noticeboardquests:block/notice_board"
+    },
+    "facing=south": {
+      "model": "noticeboardquests:block/notice_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "noticeboardquests:block/notice_board",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "noticeboardquests:block/notice_board",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "noticeboardquests",
+  "version": "${version}",
+  "name": "Medieval Notice Board Quests",
+  "description": "Bảng nhiệm vụ RPG Trung Cổ 3D với reset 24H, hệ thống hạng D-C-B-A-S, trả thưởng xu đồng smp_currency kèm XP và 27 nhiệm vụ đa dạng.",
+  "authors": [
+    "QuestBoard"
+  ],
+  "license": "MIT",
+  "icon": "assets/noticeboardquests/textures/item/notice_board.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.questboard.NoticeBoardQuestsMod"
+    ],
+    "client": [
+      "com.questboard.NoticeBoardQuestsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "smp_currency": "*"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "rank": "C",
+  "quests": [
+    {
+      "id": "c_slay_creeper_clean",
+      "category": "SLAY",
+      "rank": "C",
+      "title": "Đêm Xanh Nổ Tung",
+      "lore": "Kho chứa thuốc súng liên tục gặp nguy cơ cháy nổ. Phải tiêu diệt Creeper trước khi chúng kịp phát nổ!",
+      "objectiveText": "Hạ trực tiếp 6 Creeper (không để tự nổ)",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:creeper"
+          ],
+          "count": 6,
+          "label": "Creeper"
+        }
+      ],
+      "rewards": [],
+      "xp": 150
+    },
+    {
+      "id": "c_slay_swamp_witch",
+      "category": "SLAY",
+      "rank": "C",
+      "title": "Mối Họa Đầm Lầy",
+      "lore": "Những phù thủy hắc ám đầu độc dòng nước phía nam. Lữ khách nào đủ gan đối mặt độc dược hãy nhận việc.",
+      "objectiveText": "Hạ 4 Witch",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:witch"
+          ],
+          "count": 4,
+          "label": "Witch"
+        }
+      ],
+      "rewards": [],
+      "xp": 170
+    },
+    {
+      "id": "c_slay_underworld_trap",
+      "category": "SLAY",
+      "rank": "C",
+      "title": "Bẫy Dưới Lòng Đất",
+      "lore": "Đường thủy ngầm và mỏ bỏ hoang bị quái vật chiếm giữ. Dọn sạch cả hai mặt trận để mở lối khai thác.",
+      "objectiveText": "Hạ 8 Drowned và 4 Cave Spider",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:drowned"
+          ],
+          "count": 8,
+          "label": "Drowned"
+        },
+        {
+          "entities": [
+            "minecraft:cave_spider"
+          ],
+          "count": 4,
+          "label": "Cave Spider"
+        }
+      ],
+      "rewards": [],
+      "xp": 165
+    },
+    {
+      "id": "c_gather_deep_crystals",
+      "category": "GATHER",
+      "rank": "C",
+      "title": "Mỏ Tinh Thể Sâu",
+      "lore": "Pháp sư của hội cần tinh thể dẫn sáng để chế tạo kính thiên văn mới.",
+      "objectiveText": "Giao 18 Thạch anh Nether và 8 Mảnh Amethyst",
+      "gatherTargets": [
+        {
+          "item": "minecraft:quartz",
+          "count": 18,
+          "label": "Thạch anh Nether"
+        },
+        {
+          "item": "minecraft:amethyst_shard",
+          "count": 8,
+          "label": "Mảnh Amethyst"
+        }
+      ],
+      "rewards": [],
+      "xp": 145
+    },
+    {
+      "id": "c_gather_healer_order",
+      "category": "GATHER",
+      "rank": "C",
+      "title": "Đơn Thuốc Của Thầy Lang",
+      "lore": "Thầy lang cần sáp ong nguyên chất và hoa anh túc đỏ để điều chế thuốc xoa dịu thương tích.",
+      "objectiveText": "Giao 12 Sáp ong (Honeycomb) và 10 Hoa Poppy",
+      "gatherTargets": [
+        {
+          "item": "minecraft:honeycomb",
+          "count": 12,
+          "label": "Sáp ong"
+        },
+        {
+          "item": "minecraft:poppy",
+          "count": 10,
+          "label": "Hoa Poppy"
+        }
+      ],
+      "rewards": [],
+      "xp": 150
+    },
+    {
+      "id": "c_gather_warrior_leather",
+      "category": "GATHER",
+      "rank": "C",
+      "title": "Da Thuộc Chiến Binh",
+      "lore": "Đội cận vệ đặt may bao kiếm mới và lông mũi tên cho tuần tra biên giới.",
+      "objectiveText": "Giao 20 Da bò và 16 Lông vũ",
+      "gatherTargets": [
+        {
+          "item": "minecraft:leather",
+          "count": 20,
+          "label": "Da bò"
+        },
+        {
+          "item": "minecraft:feather",
+          "count": 16,
+          "label": "Lông vũ"
+        }
+      ],
+      "rewards": [],
+      "xp": 155
+    },
+    {
+      "id": "c_riddle_three_gears",
+      "category": "RIDDLE",
+      "rank": "C",
+      "title": "Khóa Cổ 3 Bánh Răng",
+      "lore": "Cánh cửa sắt của thư khố khóa bằng mật mã dịch chuyển Caesar. Mỗi đợt dán bảng sẽ có một mã hóa mới!",
+      "objectiveText": "Giải mã từ tiếng Anh viết hoa bằng phép dịch Caesar",
+      "riddle": {
+        "type": "DYNAMIC_CAESAR",
+        "wordPool": [
+          "IRON",
+          "GOLD",
+          "BOOK",
+          "FIRE",
+          "STAR",
+          "MAPS",
+          "WOLF",
+          "MOON",
+          "CAVE",
+          "FORT"
+        ],
+        "minShift": 1,
+        "maxShift": 5,
+        "prompt": "Bản khắc ghi: \"%s\" đã bị dịch TỚI %d chữ trong bảng chữ cái tiếng Anh (A→Z).\nHãy dịch NGƯỢC lại để tìm từ gốc (viết hoa):",
+        "maxAttempts": 4
+      },
+      "rewards": [],
+      "xp": 175
+    },
+    {
+      "id": "c_riddle_blind_craft",
+      "category": "RIDDLE",
+      "rank": "C",
+      "title": "Chế Tạo Mù",
+      "lore": "Bản vẽ công thức đã rách nát, chỉ còn vài dòng miêu tả món đồ cần đặt lên bàn hội.",
+      "objectiveText": "Suy đoán công thức từ gợi ý và nộp đúng 1 vật phẩm",
+      "riddle": {
+        "type": "ITEM_RIDDLE",
+        "prompt": "\"Bốn thỏi sắt trắng ôm trọn một hạt đỏ rực ở trung tâm.\nKhông phải gươm, chẳng phải khiên, nhưng là thứ quý nhất của người lạc đường về nhà.\"",
+        "requiredItems": [
+          {
+            "item": "minecraft:compass",
+            "count": 1,
+            "label": "Vật phẩm bí ẩn"
+          }
+        ]
+      },
+      "rewards": [],
+      "xp": 180
+    },
+    {
+      "id": "c_riddle_scholar_streak",
+      "category": "RIDDLE",
+      "rank": "C",
+      "title": "Chuỗi Câu Hỏi Học Giả",
+      "lore": "Hội Học Giả thử thách kiến thức của bạn qua 3 câu hỏi liên tiếp. Không được sai quá 1 lần!",
+      "objectiveText": "Hoàn thành chuỗi 3 câu hỏi Học giả",
+      "riddle": {
+        "type": "MULTI_QUIZ",
+        "maxMistakes": 1,
+        "questions": [
+          {
+            "prompt": "Câu 1/3: Trong Overworld, vật liệu nào cứng hơn Obsidian nhưng không thể khai thác trong Survival?",
+            "choices": [
+              "A. Bedrock",
+              "B. Deepslate",
+              "C. Ancient Debris",
+              "D. Iron Block"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "prompt": "Câu 2/3: Loài mob nào sẽ trở nên thù địch chỉ khi bạn nhìn thẳng vào mắt chúng?",
+            "choices": [
+              "A. Blaze",
+              "B. Enderman",
+              "C. Iron Golem",
+              "D. Ghast"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "prompt": "Câu 3/3: Quặng nào chỉ phát sáng nhẹ khi bạn chạm vào hoặc đi qua trên mặt đất?",
+            "choices": [
+              "A. Coal Ore",
+              "B. Diamond Ore",
+              "C. Redstone Ore",
+              "D. Lapis Ore"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      "rewards": [],
+      "xp": 195
+    }
+  ]
+}

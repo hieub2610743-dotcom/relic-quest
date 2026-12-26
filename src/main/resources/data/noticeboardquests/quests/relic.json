@@ -1,0 +1,1059 @@
+{
+  "category": "RELIC",
+  "quests": [
+    {
+      "id": "relic_lesser_evasion",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đồng Xu May Mắn",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Đồng Xu May Mắn",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_evasion",
+          "count": 1,
+          "label": "Đồng Xu May Mắn"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_melee_crit_chance",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Xúc Xắc Định Mệnh",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Xúc Xắc Định Mệnh",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_melee_crit_chance",
+          "count": 1,
+          "label": "Xúc Xắc Định Mệnh"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_melee_crit_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nanh Răng Cưa",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Nanh Răng Cưa",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_melee_crit_damage",
+          "count": 1,
+          "label": "Nanh Răng Cưa"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_arcane_fire",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đá Hỏa Phép",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Đá Hỏa Phép",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_arcane_fire",
+          "count": 1,
+          "label": "Đá Hỏa Phép"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_crit_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Tinh Thể Tập Trung Nứt Vỡ",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Tinh Thể Tập Trung Nứt Vỡ",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_crit_damage",
+          "count": 1,
+          "label": "Tinh Thể Tập Trung Nứt Vỡ"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_frost_healing",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Hoa Sen Băng Giá",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Hoa Sen Băng Giá",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_frost_healing",
+          "count": 1,
+          "label": "Hoa Sen Băng Giá"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_proc_spell_crit",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Bọ Hung Của Vô Vàn Bí Ẩn",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Bọ Hung Của Vô Vàn Bí Ẩn",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_proc_spell_crit",
+          "count": 1,
+          "label": "Bọ Hung Của Vô Vàn Bí Ẩn"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_roll",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Bùa Lông Vũ",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Bùa Lông Vũ",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_roll",
+          "count": 1,
+          "label": "Bùa Lông Vũ"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đá Mài Thiên Thạch",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Đá Mài Thiên Thạch",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_damage",
+          "count": 1,
+          "label": "Đá Mài Thiên Thạch"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_dex",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Huân Chương Anh Dũng",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Huân Chương Anh Dũng",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_dex",
+          "count": 1,
+          "label": "Huân Chương Anh Dũng"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_health",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Lọ Nước Bất Tận",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Lọ Nước Bất Tận",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_health",
+          "count": 1,
+          "label": "Lọ Nước Bất Tận"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_ranged",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Mắt Đại Bàng",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Mắt Đại Bàng",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_ranged",
+          "count": 1,
+          "label": "Mắt Đại Bàng"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_spell_haste",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đồng Hồ Bấm Giờ Của Pháp Sư",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Đồng Hồ Bấm Giờ Của Pháp Sư",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_spell_haste",
+          "count": 1,
+          "label": "Đồng Hồ Bấm Giờ Của Pháp Sư"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_lesser_use_spell_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Trăng Lưỡi Liềm Bạc",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật thất lạc không thể tự chế tác.",
+      "objectiveText": "Giao nộp 1 Trăng Lưỡi Liềm Bạc",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:lesser_use_spell_power",
+          "count": 1,
+          "label": "Trăng Lưỡi Liềm Bạc"
+        }
+      ],
+      "rewards": [],
+      "xp": 420
+    },
+    {
+      "id": "relic_medium_proc_arcane_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Cầu Huyền Bí",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Cầu Huyền Bí",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_arcane_power",
+          "count": 1,
+          "label": "Cầu Huyền Bí"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_attack_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Huy Hiệu Kiên Cường",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Huy Hiệu Kiên Cường",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_attack_damage",
+          "count": 1,
+          "label": "Huy Hiệu Kiên Cường"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_attack_speed",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Chiến Lợi Phẩm Đầu Lâu Rồng",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Chiến Lợi Phẩm Đầu Lâu Rồng",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_attack_speed",
+          "count": 1,
+          "label": "Chiến Lợi Phẩm Đầu Lâu Rồng"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_defense",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Vỏ Ốc Anh Vũ Titan",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Vỏ Ốc Anh Vũ Titan",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_defense",
+          "count": 1,
+          "label": "Vỏ Ốc Anh Vũ Titan"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_evasion",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Bùa Khỉ",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Bùa Khỉ",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_evasion",
+          "count": 1,
+          "label": "Bùa Khỉ"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_fire_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Cầu Lửa",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Cầu Lửa",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_fire_power",
+          "count": 1,
+          "label": "Cầu Lửa"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_frost_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Cầu Băng",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Cầu Băng",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_frost_power",
+          "count": 1,
+          "label": "Cầu Băng"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_healing_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Cầu Thánh",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Cầu Thánh",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_healing_power",
+          "count": 1,
+          "label": "Cầu Thánh"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_ranged_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Dây Cung Vàng",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Dây Cung Vàng",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_ranged_damage",
+          "count": 1,
+          "label": "Dây Cung Vàng"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_spell_haste",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đồng Hồ Cát Của Kẻ Tháo Gỡ",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Đồng Hồ Cát Của Kẻ Tháo Gỡ",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_spell_haste",
+          "count": 1,
+          "label": "Đồng Hồ Cát Của Kẻ Tháo Gỡ"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_medium_proc_spell_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đầu Lâu Pha Lê",
+      "lore": "Hội Mạo Hiểm thu mua cổ vật trung cấp thất lạc trong di tích.",
+      "objectiveText": "Giao nộp 1 Đầu Lâu Pha Lê",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:medium_proc_spell_power",
+          "count": 1,
+          "label": "Đầu Lâu Pha Lê"
+        }
+      ],
+      "rewards": [],
+      "xp": 480
+    },
+    {
+      "id": "relic_greater_healing_taken",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ankh",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho thánh vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Ankh",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_healing_taken",
+          "count": 1,
+          "label": "Ankh"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_defense_block",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đá Hộ Mệnh Thần Thánh",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho thánh vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Đá Hộ Mệnh Thần Thánh",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_defense_block",
+          "count": 1,
+          "label": "Đá Hộ Mệnh Thần Thánh"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_evasion_attack",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Móc Câu Thuyền Trưởng",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Móc Câu Thuyền Trưởng",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_evasion_attack",
+          "count": 1,
+          "label": "Móc Câu Thuyền Trưởng"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_heal_cleanse",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nước Thánh",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho thánh vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Nước Thánh",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_heal_cleanse",
+          "count": 1,
+          "label": "Nước Thánh"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_heal_danger",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Vảy Rồng Xanh Biếc",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Vảy Rồng Xanh Biếc",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_heal_danger",
+          "count": 1,
+          "label": "Vảy Rồng Xanh Biếc"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_melee_stun",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Gậy Đen",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Gậy Đen",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_melee_stun",
+          "count": 1,
+          "label": "Gậy Đen"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_ranged_levitate",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Mũi Tên Cuốn Gió",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Mũi Tên Cuốn Gió",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_ranged_levitate",
+          "count": 1,
+          "label": "Mũi Tên Cuốn Gió"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_roll_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Lông Chim Sấm",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Lông Chim Sấm",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_roll_damage",
+          "count": 1,
+          "label": "Lông Chim Sấm"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_shield_reset",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ẩn Số Của Etienne",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Ẩn Số Của Etienne",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_shield_reset",
+          "count": 1,
+          "label": "Ẩn Số Của Etienne"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_perk_spell_stun",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Ánh Nhìn Độc Ác",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho cổ vật hiếm có này.",
+      "objectiveText": "Giao nộp 1 Ánh Nhìn Độc Ác",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_perk_spell_stun",
+          "count": 1,
+          "label": "Ánh Nhìn Độc Ác"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_proc_defense_danger",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Vảy Rồng Hóa Đá",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Vảy Rồng Hóa Đá",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_proc_defense_danger",
+          "count": 1,
+          "label": "Vảy Rồng Hóa Đá"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_proc_physical_trance",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Vảy Rồng Mài Sắc",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Vảy Rồng Mài Sắc",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_proc_physical_trance",
+          "count": 1,
+          "label": "Vảy Rồng Mài Sắc"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_greater_proc_spell_trance",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Vảy Rồng Xoắn Vặn",
+      "lore": "Hội Mạo Hiểm sẵn sàng trả hậu hĩnh cho di vật rồng hiếm có này.",
+      "objectiveText": "Giao nộp 1 Vảy Rồng Xoắn Vặn",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:greater_proc_spell_trance",
+          "count": 1,
+          "label": "Vảy Rồng Xoắn Vặn"
+        }
+      ],
+      "rewards": [],
+      "xp": 550
+    },
+    {
+      "id": "relic_superior_use_area_attack_damage",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Tù Và Của White City",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Tù Và Của White City",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_area_attack_damage",
+          "count": 1,
+          "label": "Tù Và Của White City"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_superior_use_area_defense_health",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Trái Tim Của Dã Thú",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Trái Tim Của Dã Thú",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_area_defense_health",
+          "count": 1,
+          "label": "Trái Tim Của Dã Thú"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_superior_use_zone_healing_taken",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Mảnh Pha Lê Lấp Lánh",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Mảnh Pha Lê Lấp Lánh",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_zone_healing_taken",
+          "count": 1,
+          "label": "Mảnh Pha Lê Lấp Lánh"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_superior_use_zone_spell_power",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Cầu Đen",
+      "lore": "Bảo vật thượng hạng cực hiếm được giới sưu tầm săn đón.",
+      "objectiveText": "Giao nộp 1 Cầu Đen",
+      "gatherTargets": [
+        {
+          "item": "relics_rpgs:superior_use_zone_spell_power",
+          "count": 1,
+          "label": "Cầu Đen"
+        }
+      ],
+      "rewards": [],
+      "xp": 650
+    },
+    {
+      "id": "relic_jewelry_unique_attack_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nhẫn Cuồng Nộ",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Nhẫn Cuồng Nộ",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_attack_ring",
+          "count": 1,
+          "label": "Nhẫn Cuồng Nộ"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_attack_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Bùa Hộ Mệnh Tra Tấn",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Bùa Hộ Mệnh Tra Tấn",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_attack_necklace",
+          "count": 1,
+          "label": "Bùa Hộ Mệnh Tra Tấn"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_dex_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Sự Báo Thù Của Angelista",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Sự Báo Thù Của Angelista",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_dex_ring",
+          "count": 1,
+          "label": "Sự Báo Thù Của Angelista"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_dex_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Kiềng Ác Ý",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Kiềng Ác Ý",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_dex_necklace",
+          "count": 1,
+          "label": "Kiềng Ác Ý"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_archer_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nhẫn Xạ Thủ Thalassian",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Nhẫn Xạ Thủ Thalassian",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_archer_ring",
+          "count": 1,
+          "label": "Nhẫn Xạ Thủ Thalassian"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_archer_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Bùa Hộ Mệnh Lữ Hành Darnassian",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Bùa Hộ Mệnh Lữ Hành Darnassian",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_archer_necklace",
+          "count": 1,
+          "label": "Bùa Hộ Mệnh Lữ Hành Darnassian"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_tank_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nhẫn Bất Khả Chiến Bại",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Nhẫn Bất Khả Chiến Bại",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_tank_ring",
+          "count": 1,
+          "label": "Nhẫn Bất Khả Chiến Bại"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_tank_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Bùa Hộ Mệnh Của Vệ Binh",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Bùa Hộ Mệnh Của Vệ Binh",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_tank_necklace",
+          "count": 1,
+          "label": "Bùa Hộ Mệnh Của Vệ Binh"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_arcane_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nhẫn Chinh Phục",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Nhẫn Chinh Phục",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_arcane_ring",
+          "count": 1,
+          "label": "Nhẫn Chinh Phục"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_arcane_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Bùa Hộ Mệnh Ma Thuật Không Ràng Buộc",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Bùa Hộ Mệnh Ma Thuật Không Ràng Buộc",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_arcane_necklace",
+          "count": 1,
+          "label": "Bùa Hộ Mệnh Ma Thuật Không Ràng Buộc"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_fire_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nhẫn Ấn Nhật Viêm",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Nhẫn Ấn Nhật Viêm",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_fire_ring",
+          "count": 1,
+          "label": "Nhẫn Ấn Nhật Viêm"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_fire_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Mặt Dây Chuyền Lửa Mặt Trời",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Mặt Dây Chuyền Lửa Mặt Trời",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_fire_necklace",
+          "count": 1,
+          "label": "Mặt Dây Chuyền Lửa Mặt Trời"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_frost_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Đá Băng Vĩnh Cửu",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Đá Băng Vĩnh Cửu",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_frost_ring",
+          "count": 1,
+          "label": "Đá Băng Vĩnh Cửu"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_frost_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Mảnh Băng Sơn",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Mảnh Băng Sơn",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_frost_necklace",
+          "count": 1,
+          "label": "Mảnh Băng Sơn"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_healing_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Vòng Tay Của Anett",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Vòng Tay Của Anett",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_healing_ring",
+          "count": 1,
+          "label": "Vòng Tay Của Anett"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_healing_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Mặt Dây Chuyền Của Adria",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Mặt Dây Chuyền Của Adria",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_healing_necklace",
+          "count": 1,
+          "label": "Mặt Dây Chuyền Của Adria"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_spell_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nhẫn Toàn Năng",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Nhẫn Toàn Năng",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_spell_ring",
+          "count": 1,
+          "label": "Nhẫn Toàn Năng"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_spell_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Mặt Dây Chuyền Minh Mẫn",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Mặt Dây Chuyền Minh Mẫn",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_spell_necklace",
+          "count": 1,
+          "label": "Mặt Dây Chuyền Minh Mẫn"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_crit_ring",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Nhẫn Thống Khổ",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Nhẫn Thống Khổ",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_crit_ring",
+          "count": 1,
+          "label": "Nhẫn Thống Khổ"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    },
+    {
+      "id": "relic_jewelry_unique_crit_necklace",
+      "category": "RELIC",
+      "rank": "A",
+      "title": "Săn Di Vật: Vòng Cổ Đau Khổ",
+      "lore": "Trang sức độc bản thất lạc không thể tự rèn đúc.",
+      "objectiveText": "Giao nộp 1 Vòng Cổ Đau Khổ",
+      "gatherTargets": [
+        {
+          "item": "jewelry:unique_crit_necklace",
+          "count": 1,
+          "label": "Vòng Cổ Đau Khổ"
+        }
+      ],
+      "rewards": [],
+      "xp": 580
+    }
+  ]
+}

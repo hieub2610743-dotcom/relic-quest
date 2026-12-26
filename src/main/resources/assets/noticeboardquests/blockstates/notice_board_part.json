@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "noticeboardquests:block/notice_board"
+    }
+  }
+}

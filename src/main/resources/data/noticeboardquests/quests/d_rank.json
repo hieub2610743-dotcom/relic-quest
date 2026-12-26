@@ -1,0 +1,187 @@
+{
+  "rank": "D",
+  "quests": [
+    {
+      "id": "d_slay_zombie_patrol",
+      "category": "SLAY",
+      "rank": "D",
+      "title": "Tuần Tra Đêm Làng",
+      "lore": "Gần đây xác sống kéo đến rìa rừng sau hoàng hôn khiến thương nhân không dám qua cầu gỗ.",
+      "objectiveText": "Hạ 10 Zombie bất kỳ",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:zombie"
+          ],
+          "count": 10,
+          "label": "Zombie"
+        }
+      ],
+      "rewards": [],
+      "xp": 60
+    },
+    {
+      "id": "d_slay_spider_nest",
+      "category": "SLAY",
+      "rank": "D",
+      "title": "Dọn Ổ Nhện Hang",
+      "lore": "Thợ mỏ báo động tơ nhện giăng kín cửa hầm phía tây. Hãy dọn sạch lũ tám chân trước khi chúng đẻ trứng.",
+      "objectiveText": "Hạ 8 Spider (nhện thường)",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:spider"
+          ],
+          "count": 8,
+          "label": "Spider"
+        }
+      ],
+      "rewards": [],
+      "xp": 70
+    },
+    {
+      "id": "d_slay_skeleton_watch",
+      "category": "SLAY",
+      "rank": "D",
+      "title": "Săn Xạ Thủ Xương",
+      "lore": "Những bộ xương cầm cung lảng vảng quanh đống đá cổ và bắn lén người đi đường.",
+      "objectiveText": "Hạ 7 Skeleton",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:skeleton"
+          ],
+          "count": 7,
+          "label": "Skeleton"
+        }
+      ],
+      "rewards": [],
+      "xp": 75
+    },
+    {
+      "id": "d_gather_granary",
+      "category": "GATHER",
+      "rank": "D",
+      "title": "Kho Thóc Mùa Vụ",
+      "lore": "Mùa đông sắp tới, quản kho cần dự trữ thêm ngũ cốc và rau củ từ nông trại quanh vùng.",
+      "objectiveText": "Giao 32 Lúa mì và 16 Cà rốt",
+      "gatherTargets": [
+        {
+          "item": "minecraft:wheat",
+          "count": 32,
+          "label": "Lúa mì"
+        },
+        {
+          "item": "minecraft:carrot",
+          "count": 16,
+          "label": "Cà rốt"
+        }
+      ],
+      "rewards": [],
+      "xp": 55
+    },
+    {
+      "id": "d_gather_mushrooms",
+      "category": "GATHER",
+      "rank": "D",
+      "title": "Nấm Rừng Ẩm",
+      "lore": "Quán rượu trung tâm cần nguyên liệu tươi cho nồi súp hầm đêm nay của lữ khách.",
+      "objectiveText": "Giao 12 Nấm đỏ và 12 Nấm nâu",
+      "gatherTargets": [
+        {
+          "item": "minecraft:red_mushroom",
+          "count": 12,
+          "label": "Nấm đỏ"
+        },
+        {
+          "item": "minecraft:brown_mushroom",
+          "count": 12,
+          "label": "Nấm nâu"
+        }
+      ],
+      "rewards": [],
+      "xp": 60
+    },
+    {
+      "id": "d_gather_blacksmith_supply",
+      "category": "GATHER",
+      "rank": "D",
+      "title": "Tiếp Tế Thợ Rèn",
+      "lore": "Lò rèn của làng đã nguội từ trưa. Hãy mang than và đá mịn đến giúp bác thợ rèn nhóm lửa.",
+      "objectiveText": "Giao 24 Than đá và 16 Đá mịn",
+      "gatherTargets": [
+        {
+          "item": "minecraft:coal",
+          "count": 24,
+          "label": "Than đá"
+        },
+        {
+          "item": "minecraft:smooth_stone",
+          "count": 16,
+          "label": "Đá mịn"
+        }
+      ],
+      "rewards": [],
+      "xp": 65
+    },
+    {
+      "id": "d_riddle_gatekeeper",
+      "category": "RIDDLE",
+      "rank": "D",
+      "title": "Câu Đố Người Gác Cổng",
+      "lore": "Người gác cổng tháp canh chỉ trao phần thưởng cho lữ khách có trí óc sắc bén.",
+      "objectiveText": "Chọn đúng đáp án cho câu đố trên giấy",
+      "riddle": {
+        "type": "MULTIPLE_CHOICE",
+        "prompt": "Ta không có miệng nhưng biết gào thét trước khi bùng nổ. Ta sợ tiếng mèo kêu hơn cả lưỡi kiếm sắt. Ta là ai?",
+        "choices": [
+          "A. Skeleton",
+          "B. Creeper",
+          "C. Enderman",
+          "D. Phantom"
+        ],
+        "answerIndex": 1,
+        "maxAttempts": 3
+      },
+      "rewards": [],
+      "xp": 70
+    },
+    {
+      "id": "d_riddle_bronze_bell",
+      "category": "RIDDLE",
+      "rank": "D",
+      "title": "Mật Mã Chuông Đồng",
+      "lore": "Trên vách tháp chuông khắc 4 chữ số cổ dựa theo số lượng đá quý trong kho vua.",
+      "objectiveText": "Giải mã dãy 4 chữ số từ 3 manh mối",
+      "riddle": {
+        "type": "PASSCODE",
+        "prompt": "Mã gồm 4 chữ số (ABCD):\n• B = 2 × A, và A = 2.\n• C = A + B + 1.\n• D = C − B − 1.\nHãy nhập chính xác ABCD:",
+        "answer": "2472",
+        "maxAttempts": 4
+      },
+      "rewards": [],
+      "xp": 80
+    },
+    {
+      "id": "d_riddle_shadow_mark",
+      "category": "RIDDLE",
+      "rank": "D",
+      "title": "Dấu Vết Trong Bóng Tối",
+      "lore": "Một thương nhân già để lại bài thơ ngắn thay cho tên món hàng ông cần mua gấp.",
+      "objectiveText": "Đọc thơ gợi ý và mang đúng 1 vật phẩm bí ẩn về nộp",
+      "riddle": {
+        "type": "ITEM_RIDDLE",
+        "prompt": "\"Tròn như mặt trăng bằng vàng nung,\nChẳng mắt chẳng môi vẫn tỏ tường.\nMũi kim xoay nhẹ theo giờ khắc,\nBáo sáng hay đêm dưới mái sương.\"",
+        "requiredItems": [
+          {
+            "item": "minecraft:clock",
+            "count": 1,
+            "label": "Vật phẩm bí ẩn"
+          }
+        ]
+      },
+      "rewards": [],
+      "xp": 75
+    }
+  ]
+}

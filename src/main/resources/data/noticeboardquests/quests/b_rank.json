@@ -1,0 +1,216 @@
+{
+  "rank": "B",
+  "quests": [
+    {
+      "id": "b_slay_border_raiders",
+      "category": "SLAY",
+      "rank": "B",
+      "title": "Kẻ Cướp Biên Ải",
+      "lore": "Đoàn cướp mang nỏ và rìu đóng trại ngoài bìa rừng. Hãy đánh tan chúng trước khi chuông báo động vang lên!",
+      "objectiveText": "Hạ 8 Pillager và 2 Vindicator",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:pillager"
+          ],
+          "count": 8,
+          "label": "Pillager"
+        },
+        {
+          "entities": [
+            "minecraft:vindicator"
+          ],
+          "count": 2,
+          "label": "Vindicator"
+        }
+      ],
+      "rewards": [],
+      "xp": 320
+    },
+    {
+      "id": "b_slay_shadow_stalkers",
+      "category": "SLAY",
+      "rank": "B",
+      "title": "Rình Rập Bóng Tối",
+      "lore": "Bóng đen cao lớn lấy trộm từng khối đá của tường thành. Hãy trừng trị chúng để thu hồi ngọc dịch chuyển.",
+      "objectiveText": "Hạ 5 Enderman",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:enderman"
+          ],
+          "count": 5,
+          "label": "Enderman"
+        }
+      ],
+      "rewards": [],
+      "xp": 340
+    },
+    {
+      "id": "b_slay_nether_purify",
+      "category": "SLAY",
+      "rank": "B",
+      "title": "Hỏa Ngục Sơ Cấp",
+      "lore": "Lệnh truy nã từ Hội Pháp Sư: tiến vào pháo đài Nether và đánh bại lực lượng canh giữ rực lửa.",
+      "objectiveText": "Hạ 6 Blaze và 3 Wither Skeleton tại Nether",
+      "slayTargets": [
+        {
+          "entities": [
+            "minecraft:blaze"
+          ],
+          "count": 6,
+          "label": "Blaze",
+          "dimension": "minecraft:the_nether"
+        },
+        {
+          "entities": [
+            "minecraft:wither_skeleton"
+          ],
+          "count": 3,
+          "label": "Wither Skeleton",
+          "dimension": "minecraft:the_nether"
+        }
+      ],
+      "rewards": [],
+      "xp": 390
+    },
+    {
+      "id": "b_gather_ancient_seaglass",
+      "category": "GATHER",
+      "rank": "B",
+      "title": "Kính Biển Cổ Đại",
+      "lore": "Các kiến trúc sư muốn thắp sáng bến cảng bằng đèn biển cổ thu hồi từ đền thờ dưới đại dương.",
+      "objectiveText": "Giao 16 Prismarine Shard và 8 Sea Lantern",
+      "gatherTargets": [
+        {
+          "item": "minecraft:prismarine_shard",
+          "count": 16,
+          "label": "Prismarine Shard"
+        },
+        {
+          "item": "minecraft:sea_lantern",
+          "count": 8,
+          "label": "Sea Lantern"
+        }
+      ],
+      "rewards": [],
+      "xp": 310
+    },
+    {
+      "id": "b_gather_royal_ores",
+      "category": "GATHER",
+      "rank": "B",
+      "title": "Kho Báu Quặng Hiếm",
+      "lore": "Ngân khố cần vàng ròng và lưu ly xanh thẫm để đúc ấn triện mới cho hội đồng.",
+      "objectiveText": "Giao 16 Vàng thỏi và 24 Lapis Lazuli",
+      "gatherTargets": [
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 16,
+          "label": "Vàng thỏi"
+        },
+        {
+          "item": "minecraft:lapis_lazuli",
+          "count": 24,
+          "label": "Lapis Lazuli"
+        }
+      ],
+      "rewards": [],
+      "xp": 325
+    },
+    {
+      "id": "b_gather_alchemy_reagents",
+      "category": "GATHER",
+      "rank": "B",
+      "title": "Nguyên Liệu Giả Kim",
+      "lore": "Đại giả kim sư cần tinh chất nóng chảy từ thế giới địa ngục để hoàn thiện công thức bất tử sơ cấp.",
+      "objectiveText": "Giao 10 Magma Cream, 8 Blaze Powder và 2 Ghast Tear",
+      "gatherTargets": [
+        {
+          "item": "minecraft:magma_cream",
+          "count": 10,
+          "label": "Magma Cream"
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "count": 8,
+          "label": "Blaze Powder"
+        },
+        {
+          "item": "minecraft:ghast_tear",
+          "count": 2,
+          "label": "Ghast Tear"
+        }
+      ],
+      "rewards": [],
+      "xp": 370
+    },
+    {
+      "id": "b_riddle_lost_signpost",
+      "category": "RIDDLE",
+      "rank": "B",
+      "title": "Biển Chỉ Đường Đảo Lộn",
+      "lore": "Tấm bản đồ rách chỉ nhắc đến vùng đất cát vàng khô hạn hoặc cao nguyên đất đỏ nơi mặt trời thiêu đốt.",
+      "objectiveText": "Đặt chân tới Desert, Badlands hoặc Savanna để thu thập manh mối",
+      "riddle": {
+        "type": "BIOME_CHECK",
+        "prompt": "\"Đi về nơi bóng cây thưa thớt, gió khô thổi qua cát vàng hay vách đất đỏ cam.\nĐứng dưới bầu trời không mưa một lần — dấu ấn hành trình sẽ tự khắc lên tay ngươi!\"",
+        "targetBiomes": [
+          "minecraft:desert",
+          "minecraft:badlands",
+          "minecraft:savanna"
+        ],
+        "biomeHint": "Desert / Badlands / Savanna"
+      },
+      "rewards": [],
+      "xp": 340
+    },
+    {
+      "id": "b_riddle_elemental_forge",
+      "category": "RIDDLE",
+      "rank": "B",
+      "title": "Lò Luyện Nguyên Tố",
+      "lore": "Bức thư niêm phong sáp tím đòi hỏi ba vật tế tượng trưng cho Thị Giác, Thanh Âm và Vĩnh Cửu.",
+      "objectiveText": "Suy đoán 3 vật phẩm từ manh mối và giao đủ số lượng",
+      "riddle": {
+        "type": "ITEM_RIDDLE",
+        "prompt": "\"1 ống mắt đồng ngắm tận chân trời,\n2 mảnh pha lê tím reo vang khi chạm bước,\n2 thỏi kim loại vàng chẳng bao giờ gỉ sét.\"",
+        "requiredItems": [
+          {
+            "item": "minecraft:spyglass",
+            "count": 1,
+            "label": "Vật tế 1"
+          },
+          {
+            "item": "minecraft:amethyst_shard",
+            "count": 2,
+            "label": "Vật tế 2"
+          },
+          {
+            "item": "minecraft:gold_ingot",
+            "count": 2,
+            "label": "Vật tế 3"
+          }
+        ]
+      },
+      "rewards": [],
+      "xp": 360
+    },
+    {
+      "id": "b_riddle_maze_seal",
+      "category": "RIDDLE",
+      "rank": "B",
+      "title": "Bùa Giải Mê Cung Ký Tự",
+      "lore": "Ba chiếc rương (1, 2, 3) đặt trước cổng mê cung. Chỉ có DUY NHẤT 1 câu khắc trên rương nói THẬT.",
+      "objectiveText": "Nhập số hiệu chiếc rương chứa Chìa Khóa (1, 2 hoặc 3)",
+      "riddle": {
+        "type": "PASSCODE",
+        "prompt": "• Rương 1 ghi: \"Chìa khóa nằm trong rương này.\"\n• Rương 2 ghi: \"Chìa khóa KHÔNG nằm trong rương 2.\"\n• Rương 3 ghi: \"Chìa khóa KHÔNG nằm trong rương 1.\"\nBiết chỉ DUY NHẤT 1 câu nói THẬT. Chìa khóa ở rương số mấy?",
+        "answer": "2",
+        "maxAttempts": 2
+      },
+      "rewards": [],
+      "xp": 400
+    }
+  ]
+}

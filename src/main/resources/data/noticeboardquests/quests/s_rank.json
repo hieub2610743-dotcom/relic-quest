@@ -1,0 +1,5 @@
+{
+  "rank": "S",
+  "_comment": "Thêm nhiệm vụ hạng S và bật rankWeights.S > 0 trong config/noticeboardquests.json",
+  "quests": []
+}
